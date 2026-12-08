@@ -9,15 +9,3 @@ body {
     color: black;
     font-family: Arial, sans-serif;
 }
-.gallery {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-.gallery .card {
-    
-  border: 1px;
-  position: relative;
-}
-
-
