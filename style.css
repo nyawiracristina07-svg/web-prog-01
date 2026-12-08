@@ -5,7 +5,25 @@
 }
 
 body {
-    background-color: white ;
+    background-color: #004526 ;
     color: black;
     font-family: Arial, sans-serif;
+}
+.filter {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 250px;
+    height: 285px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
