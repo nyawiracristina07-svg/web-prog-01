@@ -22,15 +22,30 @@ const images = [
 
 ];
 console.log(images)
-document.querySelector(".filter").innerHTML = 
+//document.querySelector(".filter").innerHTML = 
+//`
+//<article class="card">
+//<img src="${images[1].src}"
+ //alt="${images[1].title}" />
+ //<div class="subtitle">
+  //          <span class="title">${images[1].title}</span>
+  //          <span class="tag">${images[1].tag}</span>
+
+//</article>
+
+//`
+images.forEach((image) => 
+    document.querySelector(".filter").innerHTML +=
 `
 <article class="card">
-<img src="${images[1].src}"
- alt="${images[1].title}" />
+<img 
+src="${image.src}"
+ alt="${image.title}" />
  <div class="subtitle">
-            <span class="title">${images[1].title}</span>
-            <span class="tag">${images[1].tag}</span>
+            <span class="title">${image.title}</span>
+            <span class="tag">${image.tag}</span>
 
 </article>
 
 `
+)
