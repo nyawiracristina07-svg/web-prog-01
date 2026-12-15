@@ -47,5 +47,16 @@ src="${image.src}"
 
 </article>
 
+
 `
+
+
 )
+
+const collectionOfImages = document.querySelectorAll("article")
+
+collectionOfImages.forEach((element)=> {
+    element.addEventListener("click",(e)=>{
+        console.log(e.target)
+    })
+    });
