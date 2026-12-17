@@ -58,6 +58,19 @@ const collectionOfImages = document.querySelectorAll("article")
 
 collectionOfImages.forEach((element)=> {
     element.addEventListener("click",(e)=>{
-        console.log(e.target)
+        //console.log(e.target)
+        let selectedImage = e.target.querySelector("img");
+        // select modal image
+
+        let modalImg = document
+        .querySelector(".modal-container")
+        .querySelector("img");
+        // change modal image by the selected image
+
+        modalImg.src = selectedImage.src;
+        // show the modal 
+
+        document.querySelector('.modal').style.display = "block"
+     
     })
     });
